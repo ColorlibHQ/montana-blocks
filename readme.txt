@@ -2,9 +2,9 @@
 
 Contributors: colorlib
 Requires at least: 6.6
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.2
+Stable tag: 1.1.0
 License: GNU General Public License v2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Tags: blog, entertainment, full-site-editing, block-patterns, block-styles, template-editing, wide-blocks, accessibility-ready, translation-ready, custom-colors, custom-menu, custom-logo, featured-images, threaded-comments, one-column, two-columns, right-sidebar, rtl-language-support, sticky-post, theme-options
@@ -45,6 +45,22 @@ install it and loads nothing if you do not.
 1. In WordPress, go to Appearance -> Themes -> Add New Theme -> Upload Theme.
 2. Choose montana.zip and click Install Now, then Activate.
 3. Appearance -> Editor is where the header, footer, colours and templates live.
+
+== Guided starter sites ==
+
+Choose Appearance > Starter Sites. Pick a full website or one page, edit
+the title, logo, main action and cards, then preview your pages. An optional
+external action URL replaces the main button destination.
+
+Available designs (6): Boutique hotel, Mountain lodge, Beach resort, Urban hostel, Private villa, Bed and breakfast.
+
+Applying a starter publishes new pages and changes site-wide styles, template
+parts and navigation. Review on a staging site first. Your old pages remain.
+Use Finish your website to open the pages or the Site Editor. Undo is available
+for the last setup until you edit its content or design. New content moves
+to Trash or drafts. An update alone does not apply a starter.
+
+The booking request form reads the room names from the Stays page or the one-page room cards. Edit the card headings there to change the choices. Update example rates, capacity and amenities before launch. The form emails a request. It cannot confirm availability or take payment.
 
 == Frequently Asked Questions ==
 
@@ -113,8 +129,7 @@ no email address, nothing personal. add_filter( 'montana_check_for_updates',
 
 == Theme Check ==
 
-Theme Check reports two REQUIRED findings and no warnings. Both are deliberate,
-and each is the price of something the theme does on purpose.
+Theme Check reports three REQUIRED findings for this self-hosted theme.
 
 1. **add_shortcode() in inc/booking.php.** The forms have to keep working after
    a pattern is expanded into a page's content, where PHP never runs. A
@@ -125,7 +140,17 @@ and each is the price of something the theme does on purpose.
    WordPress.org directory and checks colorlib.com for its own updates. A theme
    inside the directory must not carry this header.
 
+3. **Additional starter photography.** The city photograph is available under
+   the Unsplash License. It is not GPL-compatible.
+
 == Copyright ==
+
+Additional starter photographs from the Martine collection under the Pexels License
+* hero-beach.webp by Jess Loiterton, https://www.pexels.com/photo/5007562/
+* tour-maldives.webp by Asad Photo Maldives, https://www.pexels.com/photo/12858509/
+* service-stays.webp by Quang Nguyen Vinh, https://www.pexels.com/photo/14025896/
+* city-evening.jpg from South Listings, journal-blog2.jpg, Unsplash License, https://unsplash.com/license
+
 
 Montana WordPress Theme, (C) 2026 Colorlib.
 Montana is distributed under the terms of the GNU GPL v2 or later.
@@ -195,6 +220,9 @@ theme under the GPL alone.
   https://www.pexels.com/photo/restaurant-near-mountains-covered-with-snow-3709821/
 
 == Changelog ==
+
+= 1.1.0 =
+* Add 6 guided starter designs, full and one-page imports, personalized previews, native navigation, page editing links and guarded Undo.
 
 
 = 1.0.2 =

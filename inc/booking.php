@@ -136,9 +136,8 @@ function montana_form_types() {
 /**
  * The rooms a guest can ask for, value => label.
  *
- * The four rooms the starter pages describe. A site with other rooms changes
- * them here, through `montana_room_options`, and the Rooms page's words in the
- * editor; the two are not linked.
+ * The default pages use these four rooms. Guided sites replace them with
+ * the editable Stays headings through montana_room_options at priority 5.
  *
  * @return array<string, string>
  */

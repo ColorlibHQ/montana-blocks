@@ -2,14 +2,14 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Montana 1.0.0\n"
-"Report-Msgid-Bugs-To: https://colorlib.com/\n"
+"Project-Id-Version: Montana 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/montana\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: Colorlib\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-09-25T10:43:30+00:00\n"
+"POT-Creation-Date: 2026-12-15T11:00:44+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: montana\n"
@@ -120,6 +120,7 @@ msgid "Guests"
 msgstr ""
 
 #: inc/booking.php:84
+#: inc/starter-content.php:165
 msgid "Room"
 msgstr ""
 
@@ -136,6 +137,7 @@ msgid "Subject"
 msgstr ""
 
 #: inc/booking.php:147
+#: inc/starter-setup.php:236
 msgid "Any room"
 msgstr ""
 
@@ -250,6 +252,7 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: inc/front-page-setup.php:33
+#: inc/starter-screen.php:215
 msgid "Home"
 msgstr ""
 
@@ -280,6 +283,663 @@ msgstr ""
 
 #: inc/scheme.php:97
 msgid "Switch to light mode"
+msgstr ""
+
+#: inc/starter-content.php:9
+msgid "Boutique hotel"
+msgstr ""
+
+#: inc/starter-content.php:10
+msgid "A quiet address in the old quarter"
+msgstr ""
+
+#: inc/starter-content.php:11
+msgid "Arrive for the courtyard, stay for breakfast in the library. Twelve rooms surround our little garden."
+msgstr ""
+
+#: inc/starter-content.php:12
+msgid "Request a stay"
+msgstr ""
+
+#: inc/starter-content.php:13
+msgid "Mornings in the quarter"
+msgstr ""
+
+#: inc/starter-content.php:14
+msgid "Pick up a market map at reception. Take the lane past the bookshop for coffee, then follow the canal back for afternoon tea."
+msgstr ""
+
+#: inc/starter-content.php:19
+msgid "Courtyard king"
+msgstr ""
+
+#: inc/starter-content.php:19
+msgid "From $185 · Two guests · Garden view"
+msgstr ""
+
+#: inc/starter-content.php:20
+msgid "Library suite"
+msgstr ""
+
+#: inc/starter-content.php:20
+msgid "From $260 · Two guests · Reading nook"
+msgstr ""
+
+#: inc/starter-content.php:21
+msgid "Loft twin"
+msgstr ""
+
+#: inc/starter-content.php:21
+msgid "From $155 · Two beds · Skylight"
+msgstr ""
+
+#: inc/starter-content.php:24
+#: inc/starter-content.php:102
+msgid "A hotel lounge with pale armchairs round a low table, bookshelves and framed pictures on timber walls"
+msgstr ""
+
+#: inc/starter-content.php:25
+#: inc/starter-content.php:101
+#: inc/starter-content.php:151
+msgid "A small table and two wooden chairs in a corner window over wide, still water and distant hills"
+msgstr ""
+
+#: inc/starter-content.php:26
+#: inc/starter-content.php:126
+#: inc/starter-content.php:152
+msgid "Two armchairs with sheepskins and a small round table in the sunlit glass end of an A-frame cabin"
+msgstr ""
+
+#: inc/starter-content.php:27
+#: inc/starter-content.php:52
+msgid "A timber-framed sitting room with a stone fireplace, armchairs, a red rug and tall windows onto the hills"
+msgstr ""
+
+#: inc/starter-content.php:28
+#: inc/starter-content.php:79
+#: inc/starter-content.php:153
+msgid "A plated main course with a golden fillet, glazed potatoes, mushrooms and a dark sauce"
+msgstr ""
+
+#: inc/starter-content.php:29
+#: inc/starter-content.php:100
+#: inc/starter-content.php:149
+msgid "A couple eating dinner at a candlelit wooden table outside, a snow-capped ridge behind them"
+msgstr ""
+
+#: inc/starter-content.php:34
+msgid "Mountain lodge"
+msgstr ""
+
+#: inc/starter-content.php:35
+msgid "Wake up above the lake"
+msgstr ""
+
+#: inc/starter-content.php:36
+msgid "Timber cabins at the trailhead, with space to dry your boots and a fire waiting after the descent."
+msgstr ""
+
+#: inc/starter-content.php:37
+msgid "Explore cabins"
+msgstr ""
+
+#: inc/starter-content.php:38
+msgid "From dock to ridge"
+msgstr ""
+
+#: inc/starter-content.php:39
+msgid "Borrow a paddle at the boathouse or collect a trail map by the stove. Our kitchen packs lunches for the early ridge walk."
+msgstr ""
+
+#: inc/starter-content.php:44
+msgid "Ridge A-frame"
+msgstr ""
+
+#: inc/starter-content.php:44
+msgid "From $160 · Two guests · Balcony"
+msgstr ""
+
+#: inc/starter-content.php:45
+msgid "Pine chalet"
+msgstr ""
+
+#: inc/starter-content.php:45
+msgid "From $215 · Four guests · Covered deck"
+msgstr ""
+
+#: inc/starter-content.php:46
+msgid "Fireside suite"
+msgstr ""
+
+#: inc/starter-content.php:46
+msgid "From $195 · Two guests · Stone hearth"
+msgstr ""
+
+#: inc/starter-content.php:49
+msgid "Cabins and a pine forest reflected in an alpine lake"
+msgstr ""
+
+#: inc/starter-content.php:50
+msgid "A wide bed facing the glass end wall of an A-frame cabin, hills beyond the balcony"
+msgstr ""
+
+#: inc/starter-content.php:51
+#: inc/starter-content.php:77
+#: inc/starter-content.php:125
+msgid "A wooden deck with high stools and a dining table under a timber roof, looking over forested hills"
+msgstr ""
+
+#: inc/starter-content.php:53
+msgid "The red bow of a kayak on a clear green lake, jagged snow-streaked mountains ahead"
+msgstr ""
+
+#: inc/starter-content.php:54
+msgid "A walker in a yellow jacket and a sun hat crossing bare rock with a rucksack, pines behind"
+msgstr ""
+
+#: inc/starter-content.php:59
+msgid "Beach resort"
+msgstr ""
+
+#: inc/starter-content.php:60
+msgid "A little closer to the water"
+msgstr ""
+
+#: inc/starter-content.php:61
+msgid "Step off the terrace and into the sand. Choose a beach cottage or gather the family around a shaded deck."
+msgstr ""
+
+#: inc/starter-content.php:62
+msgid "Plan your escape"
+msgstr ""
+
+#: inc/starter-content.php:63
+msgid "A day by the reef"
+msgstr ""
+
+#: inc/starter-content.php:64
+msgid "Take the morning boat to the lagoon, pause for lunch under the palms and come back along the beach at low tide."
+msgstr ""
+
+#: inc/starter-content.php:69
+msgid "Beach cottage"
+msgstr ""
+
+#: inc/starter-content.php:69
+msgid "From $210 · Two guests · Breakfast"
+msgstr ""
+
+#: inc/starter-content.php:70
+msgid "Lagoon room"
+msgstr ""
+
+#: inc/starter-content.php:70
+msgid "From $165 · Two guests · Ocean view"
+msgstr ""
+
+#: inc/starter-content.php:71
+msgid "Palm pavilion"
+msgstr ""
+
+#: inc/starter-content.php:71
+msgid "From $320 · Six guests · Private terrace"
+msgstr ""
+
+#: inc/starter-content.php:74
+msgid "Turquoise waves rolling across a sandy beach"
+msgstr ""
+
+#: inc/starter-content.php:75
+msgid "Thatched cottages beside a tropical beach"
+msgstr ""
+
+#: inc/starter-content.php:76
+msgid "Palm trees leaning over turquoise water in the Maldives"
+msgstr ""
+
+#: inc/starter-content.php:78
+#: inc/starter-content.php:104
+msgid "Wooden rowing boats tied along a jetty on a green mountain lake, grey peaks above"
+msgstr ""
+
+#: inc/starter-content.php:84
+msgid "Urban hostel"
+msgstr ""
+
+#: inc/starter-content.php:85
+msgid "Drop your bag. Meet your crew."
+msgstr ""
+
+#: inc/starter-content.php:86
+msgid "A base between the station and the waterfront. Cook together, share a table or close the door on a room of your own."
+msgstr ""
+
+#: inc/starter-content.php:87
+msgid "Find a bed"
+msgstr ""
+
+#: inc/starter-content.php:88
+msgid "The waterfront on foot"
+msgstr ""
+
+#: inc/starter-content.php:89
+msgid "Start at the common table for the daily walking route. Meet your host by the lockers for a sunset food crawl through the market."
+msgstr ""
+
+#: inc/starter-content.php:94
+msgid "Shared bunk"
+msgstr ""
+
+#: inc/starter-content.php:94
+msgid "From $32 · Locker and reading light"
+msgstr ""
+
+#: inc/starter-content.php:95
+msgid "Private twin"
+msgstr ""
+
+#: inc/starter-content.php:95
+msgid "From $89 · Two beds · Shared kitchen"
+msgstr ""
+
+#: inc/starter-content.php:96
+msgid "Group floor"
+msgstr ""
+
+#: inc/starter-content.php:96
+msgid "From $210 · Eight beds · Lounge access"
+msgstr ""
+
+#: inc/starter-content.php:99
+msgid "Stone towers above a busy avenue in the evening light"
+msgstr ""
+
+#: inc/starter-content.php:103
+#: inc/starter-content.php:128
+msgid "A table for two on a timber terrace under the trees, a green valley falling away below"
+msgstr ""
+
+#: inc/starter-content.php:109
+msgid "Private villa"
+msgstr ""
+
+#: inc/starter-content.php:110
+msgid "The whole house, all yours"
+msgstr ""
+
+#: inc/starter-content.php:111
+msgid "Gather around a long table on the terrace. Each stay includes the grounds, a stocked kitchen and a private arrival time."
+msgstr ""
+
+#: inc/starter-content.php:112
+msgid "Check dates"
+msgstr ""
+
+#: inc/starter-content.php:113
+msgid "Life on the terrace"
+msgstr ""
+
+#: inc/starter-content.php:114
+msgid "Send a shopping list ahead or walk to the village bakery. A local host can help arrange a cook for a long outdoor dinner."
+msgstr ""
+
+#: inc/starter-content.php:119
+msgid "The terrace house"
+msgstr ""
+
+#: inc/starter-content.php:119
+msgid "From $460 · Sleeps six · Outdoor dining"
+msgstr ""
+
+#: inc/starter-content.php:120
+msgid "The glass house"
+msgstr ""
+
+#: inc/starter-content.php:120
+msgid "From $520 · Sleeps four · Valley view"
+msgstr ""
+
+#: inc/starter-content.php:121
+msgid "The garden house"
+msgstr ""
+
+#: inc/starter-content.php:121
+msgid "From $390 · Sleeps four · Private lawn"
+msgstr ""
+
+#: inc/starter-content.php:124
+msgid "Wicker armchairs and potted pines on a long wooden terrace beside a hotel, clouds on the mountains"
+msgstr ""
+
+#: inc/starter-content.php:127
+#: inc/starter-content.php:150
+msgid "A dark timber chalet with a long balcony, on a meadow of daisies below the hills"
+msgstr ""
+
+#: inc/starter-content.php:129
+msgid "Two round wicker armchairs on a covered balcony, looking over misty mountains"
+msgstr ""
+
+#: inc/starter-content.php:134
+msgid "Bed and breakfast"
+msgstr ""
+
+#: inc/starter-content.php:135
+msgid "Save a seat at our table"
+msgstr ""
+
+#: inc/starter-content.php:136
+msgid "Three rooms, warm bread at eight and a handwritten list of our favorite paths through the valley."
+msgstr ""
+
+#: inc/starter-content.php:137
+msgid "Book your stay"
+msgstr ""
+
+#: inc/starter-content.php:138
+msgid "A slow Sunday"
+msgstr ""
+
+#: inc/starter-content.php:139
+msgid "Follow the orchard lane to the farm stand after breakfast. We keep a basket of picnic blankets beside the back door."
+msgstr ""
+
+#: inc/starter-content.php:144
+msgid "Orchard room"
+msgstr ""
+
+#: inc/starter-content.php:144
+msgid "From $110 · Double bed · Breakfast"
+msgstr ""
+
+#: inc/starter-content.php:145
+msgid "Window room"
+msgstr ""
+
+#: inc/starter-content.php:145
+msgid "From $125 · Two guests · Lake view"
+msgstr ""
+
+#: inc/starter-content.php:146
+msgid "Attic hideaway"
+msgstr ""
+
+#: inc/starter-content.php:146
+msgid "From $140 · Two guests · Reading chairs"
+msgstr ""
+
+#: inc/starter-content.php:154
+msgid "Two rowing boats on a still lake in the mist, the forested mountainside mirrored in the water"
+msgstr ""
+
+#: inc/starter-content.php:162
+msgid "Stays"
+msgstr ""
+
+#: inc/starter-content.php:163
+msgid "Local guide"
+msgstr ""
+
+#: inc/starter-content.php:164
+msgid "Reservations"
+msgstr ""
+
+#: inc/starter-content.php:166
+msgid "Tell us your preferred dates and number of guests. The front desk will reply with availability and the total before you commit."
+msgstr ""
+
+#: inc/starter-core.php:25
+#: inc/starter-core.php:26
+#: inc/starter-screen.php:22
+#: inc/starter-screen.php:116
+msgid "Starter Sites"
+msgstr ""
+
+#: inc/starter-core.php:233
+msgctxt "Title of the posts page created on activation"
+msgid "Blog"
+msgstr ""
+
+#: inc/starter-core.php:261
+#: inc/starter-core.php:272
+#: inc/starter-core.php:301
+msgid "The starter styles could not be saved."
+msgstr ""
+
+#: inc/starter-core.php:441
+msgid "A template part could not be saved."
+msgstr ""
+
+#: inc/starter-core.php:473
+msgid "A required starter section is missing or contains a circular reference."
+msgstr ""
+
+#: inc/starter-core.php:477
+msgid "A required starter section is empty."
+msgstr ""
+
+#: inc/starter-core.php:499
+msgid "A required starter plugin is not active."
+msgstr ""
+
+#: inc/starter-core.php:503
+msgid "The starter page template is unavailable."
+msgstr ""
+
+#: inc/starter-core.php:510
+msgid "A starter page has no sections."
+msgstr ""
+
+#: inc/starter-core.php:520
+msgid "A starter page could not be prepared."
+msgstr ""
+
+#: inc/starter-core.php:531
+msgid "The starter style could not be loaded."
+msgstr ""
+
+#: inc/starter-core.php:551
+#: inc/starter-core.php:582
+msgid "This setup was undone. Choose a starter again to create a new site."
+msgstr ""
+
+#: inc/starter-core.php:586
+msgid "That starter site does not exist."
+msgstr ""
+
+#: inc/starter-core.php:638
+msgid "Setup stopped before it finished. Please try again."
+msgstr ""
+
+#: inc/starter-core.php:653
+#: inc/starter-core.php:831
+#: inc/starter-core.php:839
+msgid "Some setup changes could not be restored."
+msgstr ""
+
+#: inc/starter-core.php:677
+msgid "Another starter is being built. Wait for it to finish before trying again."
+msgstr ""
+
+#: inc/starter-core.php:723
+msgid "The setup recovery copy could not be saved."
+msgstr ""
+
+#: inc/starter-core.php:780
+msgid "There is no starter setup to undo."
+msgstr ""
+
+#: inc/starter-core.php:785
+#: inc/starter-core.php:800
+msgid "Pages or design settings have changed since setup. Undo is unavailable to protect your edits. Use page and style revisions to restore individual changes."
+msgstr ""
+
+#: inc/starter-core.php:821
+msgid "This setup is no longer the latest one. Refresh the starter screen."
+msgstr ""
+
+#: inc/starter-screen.php:34
+msgid "Explore starter sites and preview your design"
+msgstr ""
+
+#: inc/starter-screen.php:40
+msgid "You cannot change this site’s design."
+msgstr ""
+
+#: inc/starter-screen.php:60
+msgid "Choose a permitted logo."
+msgstr ""
+
+#: inc/starter-screen.php:68
+msgid "Confirm the design change before applying."
+msgstr ""
+
+#: inc/starter-screen.php:72
+msgid "Reload the starter and try again."
+msgstr ""
+
+#: inc/starter-screen.php:76
+msgid "Choose a starter to continue."
+msgstr ""
+
+#: inc/starter-screen.php:118
+msgid "Your previous design and homepage have been restored."
+msgstr ""
+
+#: inc/starter-screen.php:128
+msgid "Finish your website"
+msgstr ""
+
+#: inc/starter-screen.php:129
+msgid "Edit your copy and replace photos in each page. Review the navigation and test the main action before sharing."
+msgstr ""
+
+#: inc/starter-screen.php:135
+msgid "Edit design"
+msgstr ""
+
+#: inc/starter-screen.php:136
+msgid "View website"
+msgstr ""
+
+#: inc/starter-screen.php:147
+msgid "Undo restores your previous design and homepage. New pages and samples move to Trash or drafts."
+msgstr ""
+
+#: inc/starter-screen.php:148
+msgid "Undo last setup"
+msgstr ""
+
+#: inc/starter-screen.php:156
+msgid "Choose a starting point. Customize the text, photos and design in WordPress."
+msgstr ""
+
+#: inc/starter-screen.php:163
+msgid "Personalize and preview"
+msgstr ""
+
+#: inc/starter-screen.php:177
+msgid "All starter sites"
+msgstr ""
+
+#: inc/starter-screen.php:185
+msgid "Layout"
+msgstr ""
+
+#: inc/starter-screen.php:187
+msgid "Full website"
+msgstr ""
+
+#: inc/starter-screen.php:188
+msgid "One page"
+msgstr ""
+
+#: inc/starter-screen.php:191
+msgid "Site title"
+msgstr ""
+
+#: inc/starter-screen.php:193
+msgid "Choose logo"
+msgstr ""
+
+#: inc/starter-screen.php:194
+msgid "Headline"
+msgstr ""
+
+#: inc/starter-screen.php:195
+msgid "Introduction"
+msgstr ""
+
+#: inc/starter-screen.php:199
+msgid "Details"
+msgstr ""
+
+#: inc/starter-screen.php:202
+msgid "Design and main action"
+msgstr ""
+
+#: inc/starter-screen.php:203
+msgid "Palette"
+msgstr ""
+
+#: inc/starter-screen.php:203
+msgid "Typography"
+msgstr ""
+
+#: inc/starter-screen.php:210
+msgid "Button label"
+msgstr ""
+
+#: inc/starter-screen.php:211
+msgid "External action URL (optional)"
+msgstr ""
+
+#: inc/starter-screen.php:214
+msgid "Preview page"
+msgstr ""
+
+#: inc/starter-screen.php:220
+msgid "Refresh preview"
+msgstr ""
+
+#: inc/starter-screen.php:221
+msgid "Publish new pages and apply the site title, logo, front page, navigation, header, footer and global styles. Existing pages stay available. Only the latest setup can be undone."
+msgstr ""
+
+#: inc/starter-screen.php:222
+msgid "Apply starter"
+msgstr ""
+
+#: inc/starter-screen.php:224
+msgid "Starter preview"
+msgstr ""
+
+#: inc/starter-setup.php:19
+msgid "Preview only. Links and forms are disabled. Nothing has been saved."
+msgstr ""
+
+#: inc/starter-setup.php:53
+msgid "This starter has no supporting sections."
+msgstr ""
+
+#: inc/starter-setup.php:61
+msgid "Enter a complete web address or leave the action URL empty."
+msgstr ""
+
+#: inc/starter-setup.php:106
+msgid "Choose an image you can edit in the Media Library."
+msgstr ""
+
+#: inc/starter-setup.php:180
+msgid "Header"
+msgstr ""
+
+#: inc/starter-setup.php:180
+msgid "Footer"
+msgstr ""
+
+#: inc/starter-setup.php:195
+msgid "Could not save your starter settings."
 msgstr ""
 
 #. translators: 1: the update host, 2: the list of values sent, 3: filter name.

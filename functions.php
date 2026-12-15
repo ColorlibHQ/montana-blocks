@@ -13,7 +13,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'MONTANA_VERSION', '1.0.2' );
+define( 'MONTANA_VERSION', '1.1.0' );
 
 /**
  * Theme supports.
@@ -187,3 +187,10 @@ require get_template_directory() . '/inc/forms.php';
 require get_template_directory() . '/inc/woocommerce.php';
 require get_template_directory() . '/inc/scheme.php';
 require get_template_directory() . '/inc/updates.php';
+
+// The guided setup runs only when a site owner explicitly applies a starter.
+require get_parent_theme_file_path( 'inc/starter-core.php' );
+require get_parent_theme_file_path( 'inc/starter-content.php' );
+require get_parent_theme_file_path( 'inc/starter-layouts.php' );
+require get_parent_theme_file_path( 'inc/starter-setup.php' );
+require get_parent_theme_file_path( 'inc/starter-screen.php' );
